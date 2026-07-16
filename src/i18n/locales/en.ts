@@ -2,15 +2,15 @@ import type { Translations } from "../types";
 
 export const en: Translations = {
   meta: {
-    title: "Diego Harrison — .NET Backend Developer | Systems Analyst",
+    title: "Diego Harrison — .NET Software Engineer & Systems Analyst",
     description:
-      "Software developer with 10+ years of experience in .NET backend, APIs and microservices. Specialist in C#, .NET Core, Clean Architecture, DDD, CQRS and databases.",
+      "Software engineer with 10 years of experience as a developer — 7 of them in .NET backend, APIs and microservices — focused on generative AI and AI-augmented development with agents like Cursor, Kiro, Claude and Codex.",
   },
   personal: {
-    shortHeadline: ".NET Backend Developer",
+    shortHeadline: ".NET Software Engineer",
     headlineSuffix: " & Systems Analyst",
     tagline:
-      "I build scalable APIs and microservices in .NET, focused on clean architecture, performance and systems integration.",
+      "I build scalable APIs and microservices in .NET and supercharge delivery with generative AI and coding agents like Cursor, Kiro, Claude and Codex.",
     location: "Caucaia, CE, Brazil",
     availability: "Available for opportunities",
   },
@@ -35,8 +35,9 @@ export const en: Translations = {
       "Passionate about building reliable, well-architected APIs and systems designed to scale.",
     whoIAm: "Who I Am",
     paragraphs: [
-      "I'm a software developer with 10+ years of experience in backend development and API design, building scalable applications, systems integrations and performance-oriented solutions.",
+      "I'm a software engineer with 10 years of experience in software development — 7 of them focused on .NET backend and API design — building scalable applications, systems integrations and performance-oriented solutions.",
       "I have deep experience with software architecture — microservices, Clean Architecture, DDD and CQRS — along with strong work on relational databases, query optimization and development best practices. I work with agile methodologies, code review and cross-functional teams.",
+      "I currently focus on generative AI and AI-augmented development: I use agents like Cursor, Kiro, Claude and Codex daily (plus GitHub Copilot and others), with multi-agent workflows, MCP, RAG and context engineering to accelerate delivery without compromising quality and governance.",
     ],
     education: "Education",
     educationItems: [
@@ -51,7 +52,10 @@ export const en: Translations = {
     ],
     coreExpertise: "Core Expertise",
     expertise: [
-      ".NET Backend Development",
+      ".NET Software Engineering",
+      "Generative AI",
+      "AI-Augmented Development",
+      "AI Agents (Cursor, Kiro, Claude, Codex)",
       "REST APIs",
       "Microservices",
       "Clean Architecture",
@@ -59,25 +63,24 @@ export const en: Translations = {
       "CQRS & MediatR",
       "Messaging (RabbitMQ, Kafka)",
       "Database Optimization",
-      "Systems Integration",
       "Agile Methodologies",
-      "Full Stack Development",
     ],
   },
   experience: {
     label: "Experience",
-    title: "10+ years building backend systems",
+    title: "10 years in tech, 7 focused on .NET",
     description:
       "From modernizing legacy platforms to microservices architectures — across fintech, transportation, retail, industry and public sector.",
     jobs: [
       {
-        role: "Senior .NET Developer",
+        role: "Senior .NET Software Engineer",
         period: "Oct 2025 – May 2026",
         highlights: [
           "Fixed-scope project for a national leader in public-sector management solutions",
           "Development of APIs and microservices in .NET Core",
           "Applied DDD, CQRS, MediatR and Clean Architecture",
           "Messaging and persistence with MongoDB and SQL Server",
+          "AI-augmented development with Cursor, Kiro, Claude and Codex",
           "Front-end in React and delivery via Azure DevOps (Kanban)",
         ],
       },
@@ -202,9 +205,9 @@ export const en: Translations = {
           "Containerization with Docker and automation of builds, releases and CI/CD pipelines on Azure DevOps.",
       },
       {
-        title: "Analysis & Problem Solving",
+        title: "AI-Augmented Development",
         description:
-          "Analytical profile in requirements gathering, systems integration and solving complex problems.",
+          "Using AI agents like Cursor, Kiro, Claude and Codex, with multi-agent workflows, MCP and RAG to accelerate delivery while keeping quality and governance.",
       },
     ],
   },
@@ -212,14 +215,14 @@ export const en: Translations = {
     label: "Tech Stack",
     title: "Tools and technologies I use",
     description:
-      "A stack built over 10+ years developing backend systems and full stack applications.",
+      "A stack built over 10 years in tech — 7 of them in .NET backend — now combined with generative AI and coding agents in my daily workflow.",
     categories: {
       backend: "Backend",
       frontend: "Frontend",
       cloud: "Cloud & DevOps",
       messaging: "Messaging",
       databases: "Databases",
-      ai: "Architecture & Practices",
+      ai: "AI & Agents",
     },
   },
   highlights: {
@@ -229,10 +232,10 @@ export const en: Translations = {
       "Key areas where I delivered value building and maintaining backend systems across different industries.",
     items: [
       {
-        title: "10+ Years in .NET Backend",
+        title: "7 Years of .NET, 10 in Tech",
         description:
-          "A decade building APIs and services in C#, .NET Core and .NET Framework for products of all sizes.",
-        metric: "10+ Years",
+          "10 years as a software developer, 7 of them building APIs and services in C#, .NET Core and .NET Framework for products of all sizes.",
+        metric: "7 yrs .NET",
       },
       {
         title: "Microservices & Clean Architecture",
@@ -258,6 +261,12 @@ export const en: Translations = {
           "End-to-end delivery when needed, with React, Angular and Node.js on top of .NET backend.",
         metric: "React + Angular",
       },
+      {
+        title: "Generative AI Development",
+        description:
+          "Daily use of AI agents — Cursor, Kiro, Claude and Codex — with multi-agent workflows, MCP and RAG to speed up engineering with quality.",
+        metric: "Cursor · Claude · Codex",
+      },
     ],
   },
   contact: {
@@ -273,7 +282,7 @@ export const en: Translations = {
     github: "GitHub",
   },
   footer: {
-    role: ".NET Backend Developer",
+    role: ".NET Software Engineer",
   },
   resume: {
     summary: "Summary",

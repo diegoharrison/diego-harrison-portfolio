@@ -15,40 +15,45 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Diego Harrison — Desenvolvedor Backend .NET | Analista de Sistemas",
+  title: "Diego Harrison — Engenheiro de Software .NET | Analista de Sistemas",
   description:
-    "Desenvolvedor de software com mais de 10 anos de experiência em backend .NET, APIs e microsserviços. Especialista em C#, .NET Core, Clean Architecture, DDD, CQRS e bancos de dados.",
+    "Engenheiro de Software com 10 anos de experiência como desenvolvedor, sendo 7 em backend .NET, APIs e microsserviços, com foco em IA generativa e desenvolvimento aumentado por agentes de IA (Cursor, Kiro, Claude, Codex).",
   keywords: [
     "Diego Harrison",
     "Diego Harrison de Sousa Mesquita",
-    "Desenvolvedor Backend .NET",
+    "Engenheiro de Software .NET",
     "Analista de Sistemas",
     "C#",
     ".NET Core",
     "Microsserviços",
+    "IA Generativa",
+    "Agentes de IA",
+    "Cursor",
+    "Claude",
+    "Codex",
+    "Kiro",
+    "MCP",
+    "RAG",
+    "LLM",
     "Clean Architecture",
     "DDD",
     "CQRS",
-    "APIs REST",
-    "RabbitMQ",
-    "Kafka",
-    "SQL Server",
   ],
   authors: [{ name: "Diego Harrison de Sousa Mesquita" }],
   creator: "Diego Harrison de Sousa Mesquita",
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    title: "Diego Harrison — Desenvolvedor Backend .NET",
+    title: "Diego Harrison — Engenheiro de Software .NET",
     description:
-      "Construindo APIs e microsserviços escaláveis em .NET, com foco em arquitetura limpa, performance e integração entre sistemas.",
+      "Construindo APIs e microsserviços escaláveis em .NET, com foco em IA generativa e desenvolvimento aumentado por agentes de IA.",
     siteName: "Diego Harrison Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Diego Harrison — Desenvolvedor Backend .NET",
+    title: "Diego Harrison — Engenheiro de Software .NET",
     description:
-      "APIs REST | Microsserviços | Clean Architecture | DDD | CQRS | .NET",
+      "IA Generativa | AI Agents | Microsserviços | Clean Architecture | .NET",
   },
   robots: {
     index: true,
@@ -60,7 +65,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Diego Harrison de Sousa Mesquita",
-  jobTitle: "Desenvolvedor Backend .NET / Analista de Sistemas",
+  jobTitle: "Engenheiro de Software .NET / Analista de Sistemas",
   url: "https://diego-harrison-portfolio.vercel.app",
   email: "diegoharrisonsm@gmail.com",
   address: {
@@ -74,14 +79,15 @@ const jsonLd = {
     "https://github.com/diegoharrison",
   ],
   knowsAbout: [
-    "Desenvolvimento Backend .NET",
-    "APIs REST",
+    "Engenharia de Software .NET",
+    "IA Generativa",
+    "Agentes de IA",
+    "Desenvolvimento Aumentado por IA",
     "Microsserviços",
     "Clean Architecture",
     "Domain-Driven Design",
     "CQRS",
-    "Mensageria",
-    "Bancos de Dados",
+    "APIs REST",
   ],
 };
 

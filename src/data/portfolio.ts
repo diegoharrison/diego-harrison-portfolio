@@ -46,6 +46,7 @@ export const highlightIcons = [
   "zap",
   "shield",
   "sparkles",
+  "bot",
 ] as const;
 
 export const techStack = {
@@ -55,12 +56,16 @@ export const techStack = {
   messaging: ["RabbitMQ", "Kafka", "MassTransit"],
   databases: ["SQL Server", "PostgreSQL", "MongoDB", "DynamoDB", "Redis", "Oracle"],
   ai: [
-    "DDD",
-    "Clean Architecture",
-    "CQRS",
-    "MediatR",
-    "Design Patterns",
-    "APIs REST",
+    "Cursor",
+    "Kiro",
+    "Claude",
+    "Codex",
+    "GitHub Copilot",
+    "AI Agents",
+    "MCP",
+    "RAG",
+    "LLM Workflows",
+    "Prompt Engineering",
   ],
 };
 
@@ -73,4 +78,4 @@ export const navHrefs = [
   { key: "contact" as const, href: "#contact" },
 ];
 
-export const heroTechBadges = [".NET", "C#", "Microsserviços", "Azure DevOps", "APIs REST"];
+export const heroTechBadges = [".NET", "C#", "Microsserviços", "IA Generativa", "AI Agents"];

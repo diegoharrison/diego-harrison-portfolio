@@ -6,6 +6,7 @@ import {
   Sparkles,
   Boxes,
   Server,
+  Bot,
   type LucideIcon,
 } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
@@ -20,6 +21,7 @@ const iconMap: Record<string, LucideIcon> = {
   sparkles: Sparkles,
   boxes: Boxes,
   server: Server,
+  bot: Bot,
 };
 
 export function Highlights() {

@@ -2,15 +2,15 @@ import type { Translations } from "../types";
 
 export const es: Translations = {
   meta: {
-    title: "Diego Harrison — Desarrollador Backend .NET | Analista de Sistemas",
+    title: "Diego Harrison — Ingeniero de Software .NET & Analista de Sistemas",
     description:
-      "Desarrollador de software con más de 10 años de experiencia en backend .NET, APIs y microservicios. Especialista en C#, .NET Core, Clean Architecture, DDD, CQRS y bases de datos.",
+      "Ingeniero de Software con 10 años de experiencia como desarrollador — 7 de ellos en backend .NET, APIs y microservicios — con foco en IA generativa y desarrollo aumentado por agentes de IA como Cursor, Kiro, Claude y Codex.",
   },
   personal: {
-    shortHeadline: "Desarrollador Backend .NET",
+    shortHeadline: "Ingeniero de Software .NET",
     headlineSuffix: " & Analista de Sistemas",
     tagline:
-      "Construyo APIs y microservicios escalables en .NET, con foco en arquitectura limpia, rendimiento e integración entre sistemas.",
+      "Construyo APIs y microservicios escalables en .NET y potencio la entrega con IA generativa y agentes de código como Cursor, Kiro, Claude y Codex.",
     location: "Caucaia, CE, Brasil",
     availability: "Disponible para oportunidades",
   },
@@ -35,8 +35,9 @@ export const es: Translations = {
       "Apasionado por construir APIs y sistemas confiables, bien arquitecturados y preparados para escalar.",
     whoIAm: "Quién Soy",
     paragraphs: [
-      "Soy desarrollador de software con más de 10 años de experiencia en desarrollo backend y construcción de APIs, creando aplicaciones escalables, integraciones entre sistemas y soluciones orientadas al rendimiento.",
+      "Soy ingeniero de software con 10 años de experiencia en desarrollo de software — 7 de ellos dedicados al backend .NET y a la construcción de APIs — creando aplicaciones escalables, integraciones entre sistemas y soluciones orientadas al rendimiento.",
       "Tengo amplia experiencia en arquitectura de software — microservicios, Clean Architecture, DDD y CQRS — además de sólida actuación con bases de datos relacionales, optimización de consultas y buenas prácticas de desarrollo. Trabajo con metodologías ágiles, code review y equipos multidisciplinarios.",
+      "Actualmente me enfoco en IA generativa y desarrollo aumentado por IA: uso a diario agentes como Cursor, Kiro, Claude y Codex (además de GitHub Copilot y otros), con flujos multi-agente, MCP, RAG e ingeniería de contexto para acelerar la entrega sin renunciar a la calidad y la gobernanza.",
     ],
     education: "Formación",
     educationItems: [
@@ -51,7 +52,10 @@ export const es: Translations = {
     ],
     coreExpertise: "Expertise Principal",
     expertise: [
-      "Desarrollo Backend .NET",
+      "Ingeniería de Software .NET",
+      "IA Generativa",
+      "Desarrollo Aumentado por IA",
+      "Agentes de IA (Cursor, Kiro, Claude, Codex)",
       "APIs REST",
       "Microservicios",
       "Clean Architecture",
@@ -59,25 +63,24 @@ export const es: Translations = {
       "CQRS & MediatR",
       "Mensajería (RabbitMQ, Kafka)",
       "Optimización de Bases de Datos",
-      "Integración entre Sistemas",
       "Metodologías Ágiles",
-      "Desarrollo Full Stack",
     ],
   },
   experience: {
     label: "Experiencia",
-    title: "Más de 10 años construyendo sistemas backend",
+    title: "10 años de carrera, 7 dedicados a .NET",
     description:
       "De la modernización de plataformas legadas a arquitecturas de microservicios — en fintech, transporte, retail, industria y sector público.",
     jobs: [
       {
-        role: "Desarrollador .NET Senior",
+        role: "Ingeniero de Software .NET Senior",
         period: "Oct 2025 – May 2026",
         highlights: [
           "Proyecto de alcance cerrado para líder nacional en soluciones de gestión pública",
           "Desarrollo de APIs y microservicios en .NET Core",
           "Aplicación de DDD, CQRS, MediatR y Clean Architecture",
           "Mensajería y persistencia con MongoDB y SQL Server",
+          "Desarrollo aumentado por IA con Cursor, Kiro, Claude y Codex",
           "Front-end en React y entregas vía Azure DevOps (Kanban)",
         ],
       },
@@ -202,9 +205,9 @@ export const es: Translations = {
           "Contenerización con Docker y automatización de builds, releases y pipelines CI/CD en Azure DevOps.",
       },
       {
-        title: "Análisis & Resolución de Problemas",
+        title: "Desarrollo Aumentado por IA",
         description:
-          "Perfil analítico en el levantamiento de requisitos, la integración entre sistemas y la resolución de problemas complejos.",
+          "Uso de agentes de IA como Cursor, Kiro, Claude y Codex, con flujos multi-agente, MCP y RAG para acelerar la entrega manteniendo calidad y gobernanza.",
       },
     ],
   },
@@ -212,14 +215,14 @@ export const es: Translations = {
     label: "Stack Tecnológico",
     title: "Herramientas y tecnologías que utilizo",
     description:
-      "Un stack consolidado a lo largo de más de 10 años construyendo sistemas backend y aplicaciones full stack.",
+      "Un stack consolidado a lo largo de 10 años de carrera — 7 de ellos en backend .NET — ahora sumado a IA generativa y agentes de código en el día a día.",
     categories: {
       backend: "Backend",
       frontend: "Frontend",
       cloud: "Cloud & DevOps",
       messaging: "Mensajería",
       databases: "Bases de Datos",
-      ai: "Arquitectura & Prácticas",
+      ai: "IA & Agentes",
     },
   },
   highlights: {
@@ -229,10 +232,10 @@ export const es: Translations = {
       "Áreas donde aporté valor construyendo y manteniendo sistemas backend en diferentes sectores.",
     items: [
       {
-        title: "Más de 10 años en Backend .NET",
+        title: "7 Años con .NET, 10 de Carrera",
         description:
-          "Una década construyendo APIs y servicios en C#, .NET Core y .NET Framework para productos de todos los tamaños.",
-        metric: "10+ Años",
+          "10 años como desarrollador de software, 7 de ellos construyendo APIs y servicios en C#, .NET Core y .NET Framework para productos de todos los tamaños.",
+        metric: "7 años .NET",
       },
       {
         title: "Microservicios & Arquitectura Limpia",
@@ -258,6 +261,12 @@ export const es: Translations = {
           "Entrega de punta a punta cuando es necesario, con React, Angular y Node.js además del backend .NET.",
         metric: "React + Angular",
       },
+      {
+        title: "Desarrollo con IA Generativa",
+        description:
+          "Uso diario de agentes de IA — Cursor, Kiro, Claude y Codex — con flujos multi-agente, MCP y RAG para acelerar la ingeniería con calidad.",
+        metric: "Cursor · Claude · Codex",
+      },
     ],
   },
   contact: {
@@ -273,7 +282,7 @@ export const es: Translations = {
     github: "GitHub",
   },
   footer: {
-    role: "Desarrollador Backend .NET",
+    role: "Ingeniero de Software .NET",
   },
   resume: {
     summary: "Resumen",
