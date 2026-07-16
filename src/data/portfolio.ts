@@ -1,5 +1,7 @@
 export const personalInfo = {
   name: "Diego Harrison de Sousa Mesquita",
+  shortName: "Diego Harrison",
+  initials: "DH",
   linkedin: "https://linkedin.com/in/diegoharrison",
   github: "https://github.com/diegoharrison",
   email: "diegoharrisonsm@gmail.com",

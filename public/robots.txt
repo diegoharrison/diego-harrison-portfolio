@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gabrielfonseca.dev/sitemap.xml
+Sitemap: https://diego-harrison-portfolio.vercel.app/sitemap.xml

@@ -3,7 +3,7 @@ import { ResumeActions } from "@/components/ResumeActions";
 import { ResumeContent } from "@/components/ResumeContent";
 
 export const metadata: Metadata = {
-  title: "Resume — Gabriel Fonseca",
+  title: "Currículo — Diego Harrison",
   robots: { index: false },
 };
 

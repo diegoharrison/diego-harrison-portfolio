@@ -45,9 +45,9 @@ export function Header() {
           className="group flex items-center gap-2 font-mono text-sm font-medium text-foreground"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-border bg-white/[0.04] text-xs font-bold text-accent-light transition-colors group-hover:border-accent/40 group-hover:bg-accent/10">
-            GF
+            {personalInfo.initials}
           </span>
-          <span className="hidden sm:inline">{personalInfo.name.split(" ")[0]}</span>
+          <span className="hidden sm:inline">{personalInfo.shortName}</span>
         </a>
 
         <div className="hidden items-center gap-1 md:flex">

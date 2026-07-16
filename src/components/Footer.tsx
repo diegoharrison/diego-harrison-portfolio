@@ -13,7 +13,7 @@ export function Footer() {
       <div className="container-custom flex flex-col items-center justify-between gap-6 px-4 py-8 sm:flex-row sm:px-6 lg:px-8">
         <div className="flex items-center gap-3">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-border bg-white/[0.04] font-mono text-xs font-bold text-accent-light">
-            GF
+            {personalInfo.initials}
           </span>
           <div>
             <p className="text-sm font-medium text-foreground">
@@ -54,7 +54,7 @@ export function Footer() {
         </div>
 
         <p className="font-mono text-xs text-muted">
-          © {year} {personalInfo.name.split(" ")[0]} Fonseca
+          © {year} {personalInfo.shortName}
         </p>
       </div>
     </footer>

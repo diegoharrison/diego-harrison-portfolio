@@ -27,14 +27,14 @@ export function Contact() {
     },
     {
       label: t.contact.linkedin,
-      value: "linkedin.com/in/gf0212",
+      value: personalInfo.linkedin.replace("https://", ""),
       href: personalInfo.linkedin,
       icon: Linkedin,
       external: true,
     },
     {
       label: t.contact.github,
-      value: "github.com/Gabrielrlf",
+      value: personalInfo.github.replace("https://", ""),
       href: personalInfo.github,
       icon: Github,
       external: true,
