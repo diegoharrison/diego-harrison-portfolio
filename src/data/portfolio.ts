@@ -1,57 +1,64 @@
 export const personalInfo = {
-  name: "Gabriel Fonseca",
-  linkedin: "https://linkedin.com/in/gf0212",
-  github: "https://github.com/Gabrielrlf",
-  email: "Gabrieldevce@gmail.com",
+  name: "Diego Harrison de Sousa Mesquita",
+  linkedin: "https://linkedin.com/in/diegoharrison",
+  github: "https://github.com/diegoharrison",
+  email: "diegoharrisonsm@gmail.com",
 };
 
 export const experienceCompanies = [
-  "Bankly",
-  "Employer RH",
-  "Exadel / CPQi Group",
-  "Pague Menos",
-  "FitBank",
+  "Ahoy Belago",
+  "Blite",
+  "Buspay",
+  "Framework Digital",
+  "JBQ Global",
+  "SIS Soluções",
+  "FitBank Pagamentos",
+  "IHM Stefanini",
+  "Inova Energy",
 ];
 
 export const experienceTags = [
-  [".NET", "Kafka", "Kubernetes", "AWS", "OpenTelemetry", "AI"],
-  ["AWS Lambda", "React", "TypeScript", "Serverless"],
-  [".NET Core", "RabbitMQ", "MongoDB", "Grafana"],
-  [".NET Core", "React", "Redux", "Full Stack"],
-  [".NET Framework", "Financial APIs", "SQL Server"],
+  [".NET Core", "Microsserviços", "DDD", "CQRS", "MongoDB", "React"],
+  [".NET Core", "Microsserviços", "Clean Architecture", "MediatR", "SQL Server", "Angular"],
+  ["ASP.NET Web API", ".NET Core", "RabbitMQ", "DynamoDB", "Redis", "MassTransit"],
+  [".NET Core", "Node.js", "Kafka", "RabbitMQ", "Angular", "Docker"],
+  [".NET Core", ".NET Framework", "RabbitMQ", "React", "SQL Server", "Docker"],
+  ["Node.js", "React", "PostgreSQL", "Azure DevOps"],
+  [".NET Core", "ASP.NET MVC", "jQuery", "Docker", "SQL Server"],
+  ["Node.js", "Express.js", "React", "PL/SQL", "Oracle", "PWA"],
+  ["PHP", "AngularJS", "Ionic", "Android (Java)", "Delphi", "SQL"],
 ];
 
 export const architectureIcons = [
-  "cloud",
-  "workflow",
   "network",
-  "brain",
   "layers",
+  "workflow",
   "activity",
+  "cloud",
+  "brain",
 ] as const;
 
 export const highlightIcons = [
-  "shield",
-  "zap",
-  "sparkles",
-  "boxes",
   "server",
+  "boxes",
+  "zap",
+  "shield",
+  "sparkles",
 ] as const;
 
 export const techStack = {
-  backend: [".NET 8", ".NET 10", "ASP.NET Core", "Minimal APIs", "Node.js", "NestJS"],
-  frontend: ["React", "Next.js", "TypeScript"],
-  cloud: ["AWS", "Kubernetes", "Docker", "OpenTelemetry", "GitHub Actions"],
-  messaging: ["Kafka", "RabbitMQ"],
-  databases: ["SQL Server", "MongoDB", "DynamoDB"],
+  backend: ["C#", ".NET Core", ".NET Framework", "ASP.NET", "ASP.NET MVC", "Node.js"],
+  frontend: ["React", "Angular", "JavaScript", "jQuery", "HTML", "CSS", "Bootstrap"],
+  cloud: ["Azure DevOps", "AWS", "Docker", "Git", "GitFlow", "CI/CD"],
+  messaging: ["RabbitMQ", "Kafka", "MassTransit"],
+  databases: ["SQL Server", "PostgreSQL", "MongoDB", "DynamoDB", "Redis", "Oracle"],
   ai: [
-    "Kiro",
-    "AI Agents",
-    "Multi-Agent Systems",
-    "Agent Skills",
-    "Steering",
-    "AI Governance",
-    "LLM Workflows",
+    "DDD",
+    "Clean Architecture",
+    "CQRS",
+    "MediatR",
+    "Design Patterns",
+    "APIs REST",
   ],
 };
 
@@ -64,4 +71,4 @@ export const navHrefs = [
   { key: "contact" as const, href: "#contact" },
 ];
 
-export const heroTechBadges = [".NET", "AWS", "Kubernetes", "Kafka", "FinTech"];
+export const heroTechBadges = [".NET", "C#", "Microsserviços", "Azure DevOps", "APIs REST"];

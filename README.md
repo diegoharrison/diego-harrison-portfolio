@@ -1,6 +1,6 @@
-# Gabriel Fonseca — Portfolio
+# Diego Harrison — Portfolio
 
-A premium personal portfolio website for a Senior Software Engineer specializing in Cloud-Native Applications, AI-Driven Solutions, Distributed Systems, and FinTech platforms.
+A premium personal portfolio website for a .NET Backend Developer / Systems Analyst with 10+ years of experience in APIs, microservices, Clean Architecture, DDD and databases.
 
 ## Tech Stack
 
